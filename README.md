@@ -177,7 +177,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Kelk, Meuwese (2023), [Agreement forests of caterpillar trees: complexity, kernelization and branching](https://arxiv.org/abs/2307.12176)
 - [ ] Landry et al. (2023), [Defining Phylogenetic Network Distances Using Cherry Operations](https://doi.org/10.1109/tcbb.2022.3162991)
 - [ ] Linz, Wicke (2023), [Exploring spaces of semi-directed phylogenetic networks](https://arxiv.org/abs/2301.10818)
-- [ ] Landry, Tremblay-savard, Lafond (2024), [A Fixed-Parameter Tractable Algorithm for Finding Agreement Cherry-Reduced Subnetworks in Level-1 Orchard Networks](https://doi.org/10.1089/cmb.2023.0317)
+- [ ] Landry, Tremblay-Savard, Lafond (2024), [A Fixed-Parameter Tractable Algorithm for Finding Agreement Cherry-Reduced Subnetworks in Level-1 Orchard Networks](https://doi.org/10.1089/cmb.2023.0317)
 - [ ] Rutecka et al. (2024), [Robinson-Foulds distance between phylogenetic networks and gene trees](https://doi.org/10.1145/3698587.3701349)
 - [ ] Mestel et al. (2024), [Split-or-decompose: Improved FPT branching algorithms for maximum agreement forests](https://arxiv.org/abs/2409.18634)
 - [ ] Moulton, Spillner (2025), [Spaces of Ranked Tree-Child Networks](https://doi.org/10.1007/s00285-025-02265-2)
