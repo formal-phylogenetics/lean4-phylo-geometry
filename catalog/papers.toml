@@ -30,8 +30,8 @@
 #               before the paper's inventory; its Phase 1 completes the list here
 #   covered_by  what is already formalized, and where
 #   note        anything else
-#   landmark    true for a landmark of the field, on the maintainer's catalogue's shorter route
-#               through it
+#   starred     true for a starred paper, on the maintainer's catalogue's shorter route through
+#               the field
 
 [[family]]
 id = 1
@@ -78,7 +78,7 @@ url = "https://doi.org/10.1006/aama.2001.0759"
 kind = "theory"
 root = "Billera2001"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "amenta2007"
@@ -117,7 +117,7 @@ url = "https://doi.org/10.1109/TCBB.2010.3"
 kind = "theory+algorithm"
 root = "Owen2011Fast"
 status = "todo"
-landmark = true
+starred = true
 builds_on = ["billera2001"]
 
 [[paper]]
@@ -185,7 +185,7 @@ url = "https://doi.org/10.1214/EJP.v18-2201"
 kind = "theory"
 root = "Barden2013"
 status = "todo"
-landmark = true
+starred = true
 builds_on = ["billera2001"]
 
 [[paper]]
@@ -379,7 +379,7 @@ url = "https://doi.org/10.1515/advg.2004.023"
 kind = "theory"
 root = "Speyer2004"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "ardila2006"
@@ -624,7 +624,7 @@ url = "https://doi.org/10.1016/0025-5564(81)90043-2"
 kind = "theory"
 root = "Robinson1981"
 status = "todo"
-landmark = true
+starred = true
 note = "A foundation of the collection: its reusable results go to lean4-phylogenetics, and the paper's repository formalizes the rest (docs/CONVENTIONS.md, Section 4)"
 
 [[paper]]
