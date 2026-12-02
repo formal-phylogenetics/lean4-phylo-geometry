@@ -631,9 +631,21 @@ starred = true
 note = "A foundation of the collection: its reusable results go to lean4-phylogenetics, and the paper's repository formalizes the rest (docs/CONVENTIONS.md, Section 4)"
 
 [[paper]]
-id = "hein1996"
+id = "steel1993"
 family = 7
 order = 3
+authors = "Steel, Warnow"
+year = "1993"
+title = "Kaikoura tree theorems: Computing the maximum agreement subtree"
+url = "https://doi.org/10.1016/0020-0190(93)90181-8"
+kind = "theory+algorithm"
+root = "Steel1993"
+status = "todo"
+
+[[paper]]
+id = "hein1996"
+family = 7
+order = 4
 authors = "Hein et al."
 year = "1996"
 title = "On the Complexity of Comparing Evolutionary Trees"
@@ -645,7 +657,7 @@ status = "todo"
 [[paper]]
 id = "li1996"
 family = 7
-order = 4
+order = 5
 authors = "Li, Tromp, Zhang"
 year = "1996"
 title = "On the Nearest Neighbour Interchange Distance Between Evolutionary Trees"
@@ -657,7 +669,7 @@ status = "todo"
 [[paper]]
 id = "rodrigues2001"
 family = 7
-order = 5
+order = 6
 authors = "Rodrigues, Sagot, Wakabayashi"
 year = "2001"
 title = "Some Approximation Results for the Maximum Agreement Forest Problem"
@@ -669,7 +681,7 @@ status = "todo"
 [[paper]]
 id = "allen2001"
 family = 7
-order = 6
+order = 7
 authors = "Allen, Steel"
 year = "2001"
 title = "Subtree Transfer Operations and Their Induced Metrics on Evolutionary Trees"
@@ -681,7 +693,7 @@ status = "todo"
 [[paper]]
 id = "ganapathysaravanabavan2001"
 family = 7
-order = 7
+order = 8
 authors = "Ganapathysaravanabavan, Warnow"
 year = "2001"
 title = "Finding a Maximum Compatible Tree for a Bounded Number of Trees with Bounded Degree Is Solvable in Polynomial Time"
@@ -693,7 +705,7 @@ status = "todo"
 [[paper]]
 id = "ganapathy2002"
 family = 7
-order = 8
+order = 9
 authors = "Ganapathy, Warnow"
 year = "2002"
 title = "Approximating the Complement of the Maximum Compatible Subset of Leaves of k Trees"
@@ -705,7 +717,7 @@ status = "todo"
 [[paper]]
 id = "nakhleh2003"
 family = 7
-order = 9
+order = 10
 authors = "Nakhleh et al."
 year = "2003"
 title = "Towards the Development of Computational Tools for Evaluating Phylogenetic Network Reconstruction Methods"
@@ -717,7 +729,7 @@ status = "todo"
 [[paper]]
 id = "choy2004"
 family = 7
-order = 10
+order = 11
 authors = "Choy et al."
 year = "2004"
 title = "Computing the Maximum Agreement of Phylogenetic Networks"
@@ -729,7 +741,7 @@ status = "todo"
 [[paper]]
 id = "christiansen2005"
 family = 7
-order = 11
+order = 12
 authors = "Christiansen et al."
 year = "2005"
 title = "Computing the Quartet Distance Between Trees of Arbitrary Degree"
@@ -741,7 +753,7 @@ status = "todo"
 [[paper]]
 id = "chataigner2005"
 family = 7
-order = 12
+order = 13
 authors = "Chataigner"
 year = "2005"
 title = "Approximating the Maximum Agreement Forest on k trees"
@@ -753,7 +765,7 @@ status = "todo"
 [[paper]]
 id = "nguyen2005"
 family = 7
-order = 13
+order = 14
 authors = "Nguyen, Nguyen, Sung"
 year = "2007"
 title = "Fast algorithms for computing the tripartition-based distance between phylogenetic networks"
@@ -765,7 +777,7 @@ status = "todo"
 [[paper]]
 id = "bordewich2005"
 family = 7
-order = 14
+order = 15
 authors = "Bordewich, Semple"
 year = "2004"
 title = "On the Computational Complexity of the Rooted Subtree Prune and Regraft Distance"
@@ -777,7 +789,7 @@ status = "todo"
 [[paper]]
 id = "ganapathy2004"
 family = 7
-order = 15
+order = 16
 authors = "Ganapathy, Ramachandran, Warnow"
 year = "2004"
 title = "On contract-and-refine transformations between phylogenetic trees"
@@ -787,9 +799,21 @@ root = "Ganapathy2004"
 status = "todo"
 
 [[paper]]
+id = "ganapathy2006"
+family = 7
+order = 17
+authors = "Ganapathy et al."
+year = "2006"
+title = "Pattern Identification in Biogeography"
+url = "https://doi.org/10.1109/tcbb.2006.57"
+kind = "theory+algorithm"
+root = "Ganapathy2006"
+status = "todo"
+
+[[paper]]
 id = "rodrigues2007"
 family = 7
-order = 16
+order = 18
 authors = "Rodrigues, Sagot, Wakabayashi"
 year = "2007"
 title = "The maximum agreement forest problem: Approximation algorithms and computational experiments"
@@ -801,7 +825,7 @@ status = "todo"
 [[paper]]
 id = "cardona2008-distance"
 family = 7
-order = 17
+order = 19
 authors = "Cardona et al."
 year = "2008"
 title = "A distance metric for a class of tree-sibling phylogenetic networks"
@@ -813,7 +837,7 @@ status = "todo"
 [[paper]]
 id = "mailund2009"
 family = 7
-order = 18
+order = 20
 authors = "Mailund, Nielsen, Pedersen"
 year = "2009"
 title = "A Quadratic Time Algorithm for Computing the Quartet Distance between Two General Trees"
@@ -825,7 +849,7 @@ status = "todo"
 [[paper]]
 id = "cardona2009-comparison"
 family = 7
-order = 19
+order = 21
 authors = "Cardona, Rosselló, Valiente"
 year = "2009"
 title = "Comparison of Tree-Child Phylogenetic Networks"
@@ -837,7 +861,7 @@ status = "todo"
 [[paper]]
 id = "cardona2009-metrics1"
 family = 7
-order = 20
+order = 22
 authors = "Cardona et al."
 year = "2009"
 title = "Metrics for Phylogenetic Networks I: Generalizations of the Robinson-Foulds Metric"
@@ -849,7 +873,7 @@ status = "todo"
 [[paper]]
 id = "cardona2009-metrics2"
 family = 7
-order = 21
+order = 23
 authors = "Cardona et al."
 year = "2009"
 title = "Metrics for Phylogenetic Networks II: Nodal and Triplets Metrics"
@@ -861,7 +885,7 @@ status = "todo"
 [[paper]]
 id = "nakhleh2010"
 family = 7
-order = 22
+order = 24
 authors = "Nakhleh"
 year = "2010"
 title = "A Metric on the Space of Reduced Phylogenetic Networks"
@@ -873,7 +897,7 @@ status = "todo"
 [[paper]]
 id = "cardona2010"
 family = 7
-order = 23
+order = 25
 authors = "Cardona, Llabrés, Rosselló"
 year = "2010"
 title = "Two Results on Distances for Phylogenetic Networks"
@@ -885,7 +909,7 @@ status = "todo"
 [[paper]]
 id = "nielsen2011"
 family = 7
-order = 24
+order = 26
 authors = "Nielsen et al."
 year = "2011"
 title = "A sub-cubic time algorithm for computing the quartet distance between two general trees"
@@ -897,7 +921,7 @@ status = "todo"
 [[paper]]
 id = "crosby2012"
 family = 7
-order = 25
+order = 27
 authors = "Crosby, Williams"
 year = "2012"
 title = "A Fast Algorithm for Computing the Quartet Distance for Large Sets of Evolutionary Trees"
@@ -909,7 +933,7 @@ status = "todo"
 [[paper]]
 id = "jansson2012-computing"
 family = 7
-order = 26
+order = 28
 authors = "Jansson, Lingas"
 year = "2012"
 title = "Computing the Rooted Triplet Distance between Galled Trees by Counting Triangles"
@@ -921,7 +945,7 @@ status = "todo"
 [[paper]]
 id = "asano2012"
 family = 7
-order = 27
+order = 29
 authors = "Asano et al."
 year = "2012"
 title = "Faster computation of the Robinson–Foulds distance between phylogenetic networks"
@@ -933,7 +957,7 @@ status = "todo"
 [[paper]]
 id = "sand2013"
 family = 7
-order = 28
+order = 30
 authors = "Sand et al."
 year = "2013"
 title = "Algorithms for Computing the Triplet and Quartet Distances for Binary and General Trees"
@@ -945,7 +969,7 @@ status = "todo"
 [[paper]]
 id = "brodal2013"
 family = 7
-order = 29
+order = 31
 authors = "Brodal et al."
 year = "2013"
 title = "Efficient algorithms for computing the triplet and quartet distance between trees of arbitrary degree"
@@ -957,7 +981,7 @@ status = "todo"
 [[paper]]
 id = "whidden2013"
 family = 7
-order = 30
+order = 32
 authors = "Whidden, Beiko, Zeh"
 year = "2013"
 title = "Fixed-Parameter Algorithms for Maximum Agreement Forests"
@@ -969,7 +993,7 @@ status = "todo"
 [[paper]]
 id = "shi2014-parameterized"
 family = 7
-order = 31
+order = 33
 authors = "Shi et al."
 year = "2014"
 title = "Algorithms for parameterized maximum agreement forest problem on multiple trees"
@@ -981,7 +1005,7 @@ status = "todo"
 [[paper]]
 id = "shi2014-approximation"
 family = 7
-order = 32
+order = 34
 authors = "Shi et al."
 year = "2014"
 title = "Approximation Algorithms for Maximum Agreement Forest on Multiple Trees"
@@ -993,7 +1017,7 @@ status = "todo"
 [[paper]]
 id = "cardona2014"
 family = 7
-order = 33
+order = 35
 authors = "Cardona et al."
 year = "2014"
 title = "The Comparison of Tree-Sibling Time Consistent Phylogenetic Networks Is Graph Isomorphism-Complete"
@@ -1005,7 +1029,7 @@ status = "todo"
 [[paper]]
 id = "olver2015"
 family = 7
-order = 34
+order = 36
 authors = "Olver et al."
 year = "2023"
 title = "A duality based 2-approximation algorithm for maximum agreement forest"
@@ -1017,7 +1041,7 @@ status = "todo"
 [[paper]]
 id = "whidden2015-fixedparameter"
 family = 7
-order = 35
+order = 37
 authors = "Whidden, Beiko, Zeh"
 year = "2016"
 title = "Fixed-Parameter and Approximation Algorithms for Maximum Agreement Forests of Multifurcating Trees"
@@ -1029,7 +1053,7 @@ status = "todo"
 [[paper]]
 id = "chen2015"
 family = 7
-order = 36
+order = 38
 authors = "Chen, Fan, Sze"
 year = "2015"
 title = "Parameterized and approximation algorithms for maximum agreement forest in multifurcating trees"
@@ -1041,7 +1065,7 @@ status = "todo"
 [[paper]]
 id = "huber2015-spaces"
 family = 7
-order = 37
+order = 39
 authors = "Huber et al."
 year = "2016"
 title = "Spaces of phylogenetic networks from generalized nearest-neighbor interchange operations"
@@ -1053,7 +1077,7 @@ status = "todo"
 [[paper]]
 id = "shi2016"
 family = 7
-order = 38
+order = 40
 authors = "Shi et al."
 year = "2016"
 title = "Improved approximation algorithm for maximum agreement forest of two rooted binary phylogenetic trees"
@@ -1065,7 +1089,7 @@ status = "todo"
 [[paper]]
 id = "fischer2016"
 family = 7
-order = 39
+order = 41
 authors = "Fischer, Kelk"
 year = "2016"
 title = "On the Maximum Parsimony Distance Between Phylogenetic Trees"
@@ -1077,7 +1101,7 @@ status = "todo"
 [[paper]]
 id = "alon2016"
 family = 7
-order = 40
+order = 42
 authors = "Alon, Naves, Sudakov"
 year = "2016"
 title = "On the Maximum Quartet Distance between Phylogenetic Trees"
@@ -1089,7 +1113,7 @@ status = "todo"
 [[paper]]
 id = "kelk2016"
 family = 7
-order = 41
+order = 43
 authors = "Kelk et al."
 year = "2016"
 title = "Reduction rules for the maximum parsimony distance on phylogenetic trees"
@@ -1101,7 +1125,7 @@ status = "todo"
 [[paper]]
 id = "huber2016"
 family = 7
-order = 42
+order = 44
 authors = "Huber, Moulton, Wu"
 year = "2016"
 title = "Transforming phylogenetic networks: Moving beyond tree space"
@@ -1113,7 +1137,7 @@ status = "todo"
 [[paper]]
 id = "moulton2017"
 family = 7
-order = 43
+order = 45
 authors = "Moulton, Oldman, Wu"
 year = "2017"
 title = "A cubic-time algorithm for computing the trinet distance between level-1 networks"
@@ -1125,7 +1149,7 @@ status = "todo"
 [[paper]]
 id = "jansson2017"
 family = 7
-order = 44
+order = 46
 authors = "Jansson, Rajaby"
 year = "2017"
 title = "A More Practical Algorithm for the Rooted Triplet Distance"
@@ -1137,7 +1161,7 @@ status = "todo"
 [[paper]]
 id = "bordewich2017-lost"
 family = 7
-order = 45
+order = 47
 authors = "Bordewich, Linz, Semple"
 year = "2017"
 title = "Lost in space? Generalising subtree prune and regraft to spaces of phylogenetic networks"
@@ -1149,7 +1173,7 @@ status = "todo"
 [[paper]]
 id = "gambette2017-rearrangement"
 family = 7
-order = 46
+order = 48
 authors = "Gambette et al."
 year = "2017"
 title = "Rearrangement moves on rooted phylogenetic networks"
@@ -1161,7 +1185,7 @@ status = "todo"
 [[paper]]
 id = "gambette2017-uprooted"
 family = 7
-order = 47
+order = 49
 authors = "Gambette, Huber, Scholz"
 year = "2017"
 title = "Uprooted Phylogenetic Networks"
@@ -1173,7 +1197,7 @@ status = "todo"
 [[paper]]
 id = "shi2018"
 family = 7
-order = 48
+order = 50
 authors = "Shi et al."
 year = "2018"
 title = "A parameterized algorithm for the Maximum Agreement Forest problem on multiple rooted multifurcating trees"
@@ -1185,7 +1209,7 @@ status = "todo"
 [[paper]]
 id = "francis2018-bounds"
 family = 7
-order = 49
+order = 51
 authors = "Francis et al."
 year = "2018"
 title = "Bounds for phylogenetic network space metrics"
@@ -1197,7 +1221,7 @@ status = "todo"
 [[paper]]
 id = "janssen2018-exploring"
 family = 7
-order = 50
+order = 52
 authors = "Janssen et al."
 year = "2018"
 title = "Exploring the Tiers of Rooted Phylogenetic Network Space Using Tail Moves"
@@ -1209,7 +1233,7 @@ status = "todo"
 [[paper]]
 id = "klawitter2018"
 family = 7
-order = 51
+order = 53
 authors = "Klawitter"
 year = "2018"
 title = "The SNPR neighbourhood of tree-child networks"
@@ -1221,7 +1245,7 @@ status = "todo"
 [[paper]]
 id = "janssen2019"
 family = 7
-order = 52
+order = 54
 authors = "Janssen, Klawitter"
 year = "2019"
 title = "Rearrangement operations on unrooted phylogenetic networks"
@@ -1233,7 +1257,7 @@ status = "todo"
 [[paper]]
 id = "lafond2019-complexity"
 family = 7
-order = 53
+order = 55
 authors = "Lafond et al."
 year = "2019"
 title = "The complexity of comparing multiply-labelled trees by extending phylogenetic-tree metrics"
@@ -1245,7 +1269,7 @@ status = "todo"
 [[paper]]
 id = "forcey2020-galois"
 family = 7
-order = 54
+order = 56
 authors = "Forcey, Scalzo"
 year = "2021"
 title = "Galois connections for phylogenetic networks and their polytopes"
@@ -1257,7 +1281,7 @@ status = "todo"
 [[paper]]
 id = "fischer2020-treebased"
 family = 7
-order = 55
+order = 57
 authors = "Fischer, Francis"
 year = "2020"
 title = "How tree-based is my network? Proximity measures for unrooted phylogenetic networks"
@@ -1269,7 +1293,7 @@ status = "todo"
 [[paper]]
 id = "yamada2020"
 family = 7
-order = 56
+order = 58
 authors = "Yamada, Chen, Wang"
 year = "2020"
 title = "Improved Practical Algorithms for Rooted Subtree Prune and Regraft (rSPR) Distance and Hybridization Number"
@@ -1281,7 +1305,7 @@ status = "todo"
 [[paper]]
 id = "durell2020"
 family = 7
-order = 57
+order = 59
 authors = "Durell, Forcey"
 year = "2020"
 title = "Level-1 phylogenetic networks and their balanced minimum evolution polytopes"
@@ -1293,7 +1317,7 @@ status = "todo"
 [[paper]]
 id = "forcey2020-networks"
 family = 7
-order = 58
+order = 60
 authors = "Forcey, Scalzo"
 year = "2020"
 title = "Phylogenetic Networks as Circuits With Resistance Distance"
@@ -1305,7 +1329,7 @@ status = "todo"
 [[paper]]
 id = "adams2020"
 family = 7
-order = 59
+order = 61
 authors = "Adams, Castoe"
 year = "2020"
 title = "Probabilistic Species Tree Distances: Implementing the Multispecies Coalescent to Compare Species Trees Within the Same Model-Based Framework Used to Estimate Them"
@@ -1317,7 +1341,7 @@ status = "todo"
 [[paper]]
 id = "klawitter2020"
 family = 7
-order = 60
+order = 62
 authors = "Klawitter"
 year = "2020"
 title = "The agreement distance of unrooted phylogenetic networks"
@@ -1329,7 +1353,7 @@ status = "todo"
 [[paper]]
 id = "fischer2020-space"
 family = 7
-order = 61
+order = 63
 authors = "Fischer, Francis"
 year = "2020"
 title = "The Space of Tree-Based Phylogenetic Networks"
@@ -1341,7 +1365,7 @@ status = "todo"
 [[paper]]
 id = "jansson2021"
 family = 7
-order = 62
+order = 64
 authors = "Jansson et al."
 year = "2021"
 title = "Computing the Rooted Triplet Distance Between Phylogenetic Networks"
@@ -1353,7 +1377,7 @@ status = "todo"
 [[paper]]
 id = "janssen2021"
 family = 7
-order = 63
+order = 65
 authors = "Janssen"
 year = "2021"
 title = "Heading in the right direction? Using head moves to traverse phylogenetic network space"
@@ -1365,7 +1389,7 @@ status = "todo"
 [[paper]]
 id = "jones2021"
 family = 7
-order = 64
+order = 66
 authors = "Jones, Kelk, Stougie"
 year = "2021"
 title = "Maximum parsimony distance on phylogenetic trees: A linear kernel and constant factor approximation algorithm"
@@ -1377,7 +1401,7 @@ status = "todo"
 [[paper]]
 id = "yakici2022"
 family = 7
-order = 65
+order = 67
 authors = "Yakici, Ogilvie, Nakhleh"
 year = "2022"
 title = "Phylogenetic Network Dissimilarity Measures that Take Branch Lengths into Account"
@@ -1389,7 +1413,7 @@ status = "todo"
 [[paper]]
 id = "kelk2023"
 family = 7
-order = 66
+order = 68
 authors = "Kelk, Meuwese"
 year = "2023"
 title = "Agreement forests of caterpillar trees: complexity, kernelization and branching"
@@ -1401,7 +1425,7 @@ status = "todo"
 [[paper]]
 id = "landry2023"
 family = 7
-order = 67
+order = 69
 authors = "Landry et al."
 year = "2023"
 title = "Defining Phylogenetic Network Distances Using Cherry Operations"
@@ -1413,7 +1437,7 @@ status = "todo"
 [[paper]]
 id = "linz2023"
 family = 7
-order = 68
+order = 70
 authors = "Linz, Wicke"
 year = "2023"
 title = "Exploring spaces of semi-directed level-1 networks"
@@ -1425,7 +1449,7 @@ status = "todo"
 [[paper]]
 id = "landry2024"
 family = 7
-order = 69
+order = 71
 authors = "Landry, Tremblay-Savard, Lafond"
 year = "2024"
 title = "A Fixed-Parameter Tractable Algorithm for Finding Agreement Cherry-Reduced Subnetworks in Level-1 Orchard Networks"
@@ -1437,7 +1461,7 @@ status = "todo"
 [[paper]]
 id = "rutecka2024"
 family = 7
-order = 70
+order = 72
 authors = "Rutecka et al."
 year = "2024"
 title = "Robinson-Foulds distance between phylogenetic networks and gene trees"
@@ -1449,7 +1473,7 @@ status = "todo"
 [[paper]]
 id = "mestel2024"
 family = 7
-order = 71
+order = 73
 authors = "Mestel et al."
 year = "2024"
 title = "Split-or-decompose: Improved FPT branching algorithms for maximum agreement forests"
@@ -1461,7 +1485,7 @@ status = "todo"
 [[paper]]
 id = "moulton2025"
 family = 7
-order = 72
+order = 74
 authors = "Moulton, Spillner"
 year = "2025"
 title = "Spaces of Ranked Tree-Child Networks"
@@ -1473,7 +1497,7 @@ status = "todo"
 [[paper]]
 id = "ribas2026"
 family = 7
-order = 73
+order = 75
 authors = "Ribas, Pons, Ané"
 year = "2026"
 title = "A μ-Distance for Semidirected Orchard Phylogenetic Networks"
@@ -1485,7 +1509,7 @@ status = "todo"
 [[paper]]
 id = "kelk2026"
 family = 7
-order = 74
+order = 76
 authors = "Kelk, Meuwese, van Iersel"
 year = "2026"
 title = "A Kernel for the Maximum Agreement Forest Problem on Multiple Binary Phylogenetic Trees"
@@ -1497,7 +1521,7 @@ status = "todo"
 [[paper]]
 id = "li2026"
 family = 7
-order = 75
+order = 77
 authors = "Li, Liu, Long"
 year = "2026"
 title = "Computing the Arc-Deletion Distance to Orchard Networks is NP-hard"
@@ -1509,7 +1533,7 @@ status = "todo"
 [[paper]]
 id = "reichling2026"
 family = 7
-order = 76
+order = 78
 authors = "Reichling, van Iersel, Murakami"
 year = "2026"
 title = "Metrics for classes of semi-binary phylogenetic networks using μ-representations"
