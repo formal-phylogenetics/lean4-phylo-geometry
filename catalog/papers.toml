@@ -466,7 +466,7 @@ authors = "Monod et al."
 year = "2026"
 title = "Tropical Geometry of Phylogenetic Tree Space: A statistical Perspective"
 url = "https://doi.org/10.1007/s10013-026-00795-w"
-kind = "theory"
+kind = "survey"
 root = "Monod2026"
 status = "todo"
 
