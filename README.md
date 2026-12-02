@@ -32,8 +32,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [4. Tropical geometry and tropical statistics](#4-tropical-geometry-and-tropical-statistics) | 8 | 0 | 0 | 0 | 8 |
 | [5. Information geometry and evolutionary probability spaces](#5-information-geometry-and-evolutionary-probability-spaces) | 4 | 0 | 0 | 0 | 4 |
 | [6. Ranked trees and trees with different taxon sets](#6-ranked-trees-and-trees-with-different-taxon-sets) | 6 | 0 | 0 | 0 | 6 |
-| [7. Discrete tree-space metrics and network geometry](#7-discrete-tree-space-metrics-and-network-geometry) | 73 | 0 | 0 | 0 | 73 |
-| **All** | **114** | **0** | **0** | **0** | **114** |
+| [7. Discrete tree-space metrics and network geometry](#7-discrete-tree-space-metrics-and-network-geometry) | 76 | 0 | 0 | 0 | 76 |
+| **All** | **117** | **0** | **0** | **0** | **117** |
 
 <!-- END catalog:summary -->
 
@@ -118,12 +118,15 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Li, Tromp, Zhang (1996), [On the Nearest Neighbour Interchange Distance Between Evolutionary Trees](https://doi.org/10.1006/jtbi.1996.0188)
 - [ ] Rodrigues, Sagot, Wakabayashi (2001), [Some Approximation Results for the Maximum Agreement Forest Problem](https://doi.org/10.1007/3-540-44666-4_19)
 - [ ] Allen, Steel (2001), [Subtree Transfer Operations and Their Induced Metrics on Evolutionary Trees](https://doi.org/10.1007/s00026-001-8006-8)
+- [ ] Ganapathysaravanabavan, Warnow (2001), [Finding a Maximum Compatible Tree for a Bounded Number of Trees with Bounded Degree Is Solvable in Polynomial Time](https://doi.org/10.1007/3-540-44696-6_12)
+- [ ] Ganapathy, Warnow (2002), [Approximating the Complement of the Maximum Compatible Subset of Leaves of k Trees](https://doi.org/10.1007/3-540-45753-4_12)
 - [ ] Nakhleh et al. (2003), [Towards the Development of Computational Tools for Evaluating Phylogenetic Network Reconstruction Methods](https://doi.org/10.1142/9789812776303_0030)
 - [ ] Choy et al. (2004), [Computing the Maximum Agreement of Phylogenetic Networks](https://doi.org/10.1016/j.entcs.2003.12.009)
 - [ ] Christiansen et al. (2005), [Computing the Quartet Distance Between Trees of Arbitrary Degree](https://www.semanticscholar.org/paper/d088ceaed7e75bb22c57302eba13dca1ce1f199b)
 - [ ] Chataigner (2005), [Approximating the Maximum Agreement Forest on k trees](https://doi.org/10.1016/j.ipl.2004.11.004)
 - [ ] Nguyen, Nguyen, Sung (2007), [Fast algorithms for computing the tripartition-based distance between phylogenetic networks](https://doi.org/10.1007/s10878-006-9025-5)
 - [ ] Bordewich, Semple (2004), [On the Computational Complexity of the Rooted Subtree Prune and Regraft Distance](https://doi.org/10.1007/s00026-004-0229-z)
+- [ ] Ganapathy, Ramachandran, Warnow (2004), [On contract-and-refine transformations between phylogenetic trees](https://dl.acm.org/doi/10.5555/982792.982928)
 - [ ] Rodrigues, Sagot, Wakabayashi (2007), [The maximum agreement forest problem: Approximation algorithms and computational experiments](https://doi.org/10.1016/j.tcs.2006.12.011)
 - [ ] Cardona et al. (2008), [A distance metric for a class of tree-sibling phylogenetic networks](https://doi.org/10.1093/bioinformatics/btn231)
 - [ ] Mailund, Nielsen, Pedersen (2009), [A Quadratic Time Algorithm for Computing the Quartet Distance between Two General Trees](https://doi.org/10.1109/ijcbs.2009.42)
