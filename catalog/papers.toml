@@ -377,6 +377,7 @@ url = "https://doi.org/10.1007/s00285-016-1018-0"
 kind = "theory"
 root = "Layer2017"
 status = "in-progress"
+builds_on = ["bionj", "buneman1971"]
 
 # ---------------------------------------------------------------------------------------------
 # 4. Tropical geometry and tropical statistics
