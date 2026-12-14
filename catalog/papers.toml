@@ -366,6 +366,18 @@ root = "Nye2017"
 status = "todo"
 builds_on = ["nye2011"]
 
+[[paper]]
+id = "layer2017"
+family = 3
+order = 5
+authors = "Layer, Rhodes"
+year = "2017"
+title = "Phylogenetic Trees and Euclidean Embeddings"
+url = "https://doi.org/10.1007/s00285-016-1018-0"
+kind = "theory"
+root = "Layer2017"
+status = "in-progress"
+
 # ---------------------------------------------------------------------------------------------
 # 4. Tropical geometry and tropical statistics
 # ---------------------------------------------------------------------------------------------

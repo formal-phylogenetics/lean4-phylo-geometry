@@ -28,12 +28,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Metric geometry and geodesic algorithms](#1-metric-geometry-and-geodesic-algorithms) | 7 | 0 | 0 | 0 | 7 |
 | [2. Statistical inference and optimization in tree spaces](#2-statistical-inference-and-optimization-in-tree-spaces) | 12 | 0 | 0 | 0 | 12 |
-| [3. Principal component analysis and dimensionality reduction](#3-principal-component-analysis-and-dimensionality-reduction) | 4 | 0 | 0 | 0 | 4 |
+| [3. Principal component analysis and dimensionality reduction](#3-principal-component-analysis-and-dimensionality-reduction) | 5 | 0 | 1 | 0 | 4 |
 | [4. Tropical geometry and tropical statistics](#4-tropical-geometry-and-tropical-statistics) | 8 | 0 | 0 | 0 | 8 |
 | [5. Information geometry and evolutionary probability spaces](#5-information-geometry-and-evolutionary-probability-spaces) | 4 | 0 | 0 | 0 | 4 |
 | [6. Ranked trees and trees with different taxon sets](#6-ranked-trees-and-trees-with-different-taxon-sets) | 6 | 0 | 0 | 0 | 6 |
 | [7. Discrete tree-space metrics and network geometry](#7-discrete-tree-space-metrics-and-network-geometry) | 78 | 0 | 0 | 0 | 78 |
-| **All** | **119** | **0** | **0** | **0** | **119** |
+| **All** | **120** | **0** | **1** | **0** | **119** |
 
 <!-- END catalog:summary -->
 
@@ -82,6 +82,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Feragen et al. (2013), [Tree-Space Statistics and Approximations for Large-Scale Analysis of Anatomical Trees](https://doi.org/10.1007/978-3-642-38868-2_7)
 - [ ] Nye (2014), [An Algorithm for Constructing Principal Geodesics in Phylogenetic Treespace](https://doi.org/10.1109/TCBB.2014.2309599)
 - [ ] Nye et al. (2017), [Principal Component Analysis and the Locus of the Fréchet Mean in the Space of Phylogenetic Trees](https://doi.org/10.1093/biomet/asx047)
+- [ ] Layer, Rhodes (2017), [Phylogenetic Trees and Euclidean Embeddings](https://doi.org/10.1007/s00285-016-1018-0), in progress
 
 ### 4. Tropical geometry and tropical statistics
 
