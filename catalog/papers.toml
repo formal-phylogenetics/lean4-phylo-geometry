@@ -377,7 +377,7 @@ url = "https://doi.org/10.1007/s00285-016-1018-0"
 kind = "theory"
 root = "Layer2017"
 status = "formalized"
-commit = "4cdbc4f434cc54c76e59f761119312449780a806"
+commit = "b6493a576c904c14bf1bc8ee7fa4967b63076c7f"
 builds_on = ["bionj", "buneman1971"]
 
 # ---------------------------------------------------------------------------------------------
